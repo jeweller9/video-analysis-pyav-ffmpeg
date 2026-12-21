@@ -14,7 +14,7 @@ python -m pip install -r requirements.txt
 python src/solve.py
 ```
 
-Нужны FFmpeg и ffprobe. Для GPU-замеров откройте ноутбук в Colab с CUDA.
+Нужны FFmpeg и ffprobe. [Выполненный отчёт](Seminar_1_GPU.ipynb) читает сохранённые GPU-замеры. Для повторения эксперимента на CUDA запустите `python src/gpu_experiments.py`.
 
 ## Итоги
 
