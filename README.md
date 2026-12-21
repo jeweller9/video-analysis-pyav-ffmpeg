@@ -2,16 +2,16 @@
 
 Анализ CFR/VFR, выборка по PTS, декодирование, PSNR/SSIM, Optical Flow и загрузка клипов.
 
-- **Код:** [solve.py](solve.py), [flow.py](flow.py), [gpu_experiments.py](gpu_experiments.py)
+- **Код:** [solve.py](src/solve.py), [flow.py](src/flow.py), [gpu_experiments.py](src/gpu_experiments.py)
 - **Замеры и графики:** [results/](results/)
 - **GPU-замеры:** [Seminar_1_GPU.ipynb](Seminar_1_GPU.ipynb), [results/gpu/](results/gpu/)
-- **Условие:** [Seminar_1.md](Seminar_1.md)
+- **Условие:** [Seminar_1.md](docs/Seminar_1.md)
 
 ## Запуск
 
 ```bash
 python -m pip install -r requirements.txt
-python solve.py
+python src/solve.py
 ```
 
 Нужны FFmpeg и ffprobe. Для GPU-замеров откройте ноутбук в Colab с CUDA.

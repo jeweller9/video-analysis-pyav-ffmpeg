@@ -18,7 +18,8 @@ from PIL import Image
 import torch
 from torch.utils.data import Dataset, DataLoader
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
+SRC = HERE / "src"
 
 def run(args, check=True):
     return subprocess.run([str(x) for x in args], capture_output=True, text=True, check=check)
@@ -153,7 +154,7 @@ def main():
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
     # Run the supplied example first.
-    example = run([sys.executable, HERE / "video_example.py", "--out-dir", out / "demo_run"])
+    example = run([sys.executable, SRC / "video_example.py", "--out-dir", out / "demo_run"])
     (out / "example_stdout.json").write_text(example.stdout)
     vfr = out / "demo_run/demo_vfr.mp4"
     cfr = out / "demo_cfr.mp4"
@@ -218,7 +219,7 @@ def main():
     ax.set(xlabel="CRF", ylabel="PSNR, dB")
     fig.tight_layout(); fig.savefig(out / "psnr_crf.png"); plt.close(fig)
 
-    run([args.flow_python, HERE / "flow.py", vfr, out / "flow.csv"])
+    run([args.flow_python, SRC / "flow.py", vfr, out / "flow.csv"])
     with (out / "flow.csv").open() as f:
         flow = list(csv.DictReader(f))
     write_json(out / "flow_peaks.json", sorted(flow, key=lambda x: float(x["mean_magnitude_px"]), reverse=True)[:5])
