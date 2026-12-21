@@ -1,0 +1,16 @@
+[
+  {
+    "video": "demo_vfr.mp4",
+    "decode_returncode": 0,
+    "decode_errors": "",
+    "median_interval_s": 0.03333300000000028,
+    "large_gap_after_frame": []
+  },
+  {
+    "video": "demo_cfr.mp4",
+    "decode_returncode": 0,
+    "decode_errors": "",
+    "median_interval_s": 0.03333300000000006,
+    "large_gap_after_frame": []
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "mode": "software",
+    "success": true,
+    "returncode": 0,
+    "frames": 30600,
+    "expected_frames": 30600,
+    "wall_s": 12.267270628999995,
+    "fps": 2494.4424008761316,
+    "ms_per_frame": 0.4008911970261436,
+    "gpu_power_samples": 46,
+    "sampled_gpu_board_energy_j": 179.7829206310304,
+    "power_scope": "whole GPU board during sampled interval; excludes CPU and other system energy"
+  },
+  {
+    "mode": "cuda",
+    "success": true,
+    "returncode": 0,
+    "frames": 30600,
+    "expected_frames": 30600,
+    "wall_s": 86.651949919,
+    "fps": 353.13688876712047,
+    "ms_per_frame": 2.831763069248366,
+    "gpu_power_samples": 370,
+    "sampled_gpu_board_energy_j": 2541.441753989325,
+    "power_scope": "whole GPU board during sampled interval; excludes CPU and other system energy"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "accel": "software",
+    "returncode": 0,
+    "wall_s": 0.013918415999796707,
+    "frames": 102,
+    "fps": 7328.42013067362,
+    "ms_per_frame": 0.13645505882153636,
+    "status": "ok"
+  },
+  {
+    "accel": "cuda",
+    "returncode": 244,
+    "wall_s": 0.009439542000109213,
+    "frames": null,
+    "fps": null,
+    "ms_per_frame": null,
+    "status": "fallback_or_unavailable"
+  },
+  {
+    "accel": "vaapi",
+    "returncode": 244,
+    "wall_s": 0.0069433750004463946,
+    "status": "fallback_or_unavailable",
+    "frames": null,
+    "fps": null,
+    "ms_per_frame": null
+  },
+  {
+    "accel": "videotoolbox",
+    "returncode": 0,
+    "wall_s": 0.02990537499954371,
+    "frames": null,
+    "fps": null,
+    "ms_per_frame": null,
+    "status": "fallback_or_unavailable"
+  }
+]

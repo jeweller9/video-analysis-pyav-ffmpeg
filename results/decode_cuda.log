@@ -1,0 +1,19 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/Users/max/Documents/Codex/2026-12-19/new-chat/outputs/projects/cv/seminar1/results/demo_run/demo_vfr.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.1.100
+  Duration: 00:00:03.93, start: 0.033008, bitrate: 661 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Constrained Baseline) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 320x180 [SAR 1:1 DAR 16:9], 658 kb/s, 25.93 fps, 30 tbr, 15360 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.3.100 libx264
+Device creation failed: -12.
+[vist#0:0/h264 @ 0x11ff07890] [dec:h264 @ 0x11ff09830] No device available for decoder: device type cuda needed for codec h264.
+[vist#0:0/h264 @ 0x11ff07890] [dec:h264 @ 0x11ff09830] Hardware device setup failed for decoder: Cannot allocate memory
+[vost#0:0/wrapped_avframe @ 0x11ff087b0] Error initializing a simple filtergraph
+Error opening output file -.
+Error opening output files: Cannot allocate memory
+bench: maxrss=11649024KiB

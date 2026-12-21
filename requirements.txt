@@ -1,0 +1,6 @@
+numpy
+Pillow
+torch
+av
+opencv-python-headless
+matplotlib

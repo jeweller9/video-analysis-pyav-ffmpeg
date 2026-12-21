@@ -1,0 +1,27 @@
+[
+  {
+    "previous_frame": "83",
+    "frame": "84",
+    "mean_magnitude_px": "1.7283215522766113"
+  },
+  {
+    "previous_frame": "5",
+    "frame": "6",
+    "mean_magnitude_px": "1.4624991416931152"
+  },
+  {
+    "previous_frame": "35",
+    "frame": "36",
+    "mean_magnitude_px": "1.4573651552200317"
+  },
+  {
+    "previous_frame": "77",
+    "frame": "78",
+    "mean_magnitude_px": "1.4313260316848755"
+  },
+  {
+    "previous_frame": "71",
+    "frame": "72",
+    "mean_magnitude_px": "1.3398020267486572"
+  }
+]

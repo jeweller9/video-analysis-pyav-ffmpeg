@@ -1,0 +1,8 @@
+{
+  "cuda_available": true,
+  "torch": "2.14.1+cu130",
+  "pyav": "19.1.0",
+  "gpu": "Tesla T4",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "hwaccels": "Hardware acceleration methods:\nvdpau\ncuda\nvaapi\nqsv\ndrm\nopencl\nvulkan\n\n"
+}
